@@ -513,7 +513,7 @@
     "region": "USA",
     "context": "1.0M",
     "inputPer1M": 0.15,
-    "outputPer1M": 0.47,
+    "outputPer1M": 0.45,
     "isFree": false,
     "created": 1792076662
   },

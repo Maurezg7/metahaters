@@ -61,7 +61,7 @@
     ],
     "github": {
       "stars": 111930,
-      "pushedAt": "2026-11-26",
+      "pushedAt": "2026-11-28",
       "license": "Apache-2.0"
     }
   },
@@ -126,8 +126,8 @@
       }
     ],
     "github": {
-      "stars": 78496,
-      "pushedAt": "2026-11-27",
+      "stars": 78326,
+      "pushedAt": "2026-11-28",
       "license": "NOASSERTION"
     }
   },
@@ -188,7 +188,7 @@
       }
     ],
     "github": {
-      "stars": 140186,
+      "stars": 139837,
       "pushedAt": "2026-11-27",
       "license": "BSD-3-Clause"
     }
@@ -250,8 +250,8 @@
       }
     ],
     "github": {
-      "stars": 122593,
-      "pushedAt": "2026-11-27",
+      "stars": 122447,
+      "pushedAt": "2026-11-28",
       "license": "Apache-2.0"
     }
   },
@@ -312,8 +312,8 @@
       }
     ],
     "github": {
-      "stars": 25783,
-      "pushedAt": "2026-11-27",
+      "stars": 25782,
+      "pushedAt": "2026-11-28",
       "license": "GPL-3.0"
     }
   },
@@ -374,8 +374,8 @@
       }
     ],
     "github": {
-      "stars": 53703,
-      "pushedAt": "2026-11-27",
+      "stars": 53666,
+      "pushedAt": "2026-11-28",
       "license": null
     }
   },
@@ -436,7 +436,7 @@
       }
     ],
     "github": {
-      "stars": 11369,
+      "stars": 11367,
       "pushedAt": "2026-11-27",
       "license": "BSD-3-Clause"
     }
@@ -490,8 +490,8 @@
       }
     ],
     "github": {
-      "stars": 1262,
-      "pushedAt": "2026-11-27",
+      "stars": 1263,
+      "pushedAt": "2026-11-28",
       "license": "Apache-2.0"
     }
   },
@@ -596,8 +596,8 @@
       }
     ],
     "github": {
-      "stars": 26763,
-      "pushedAt": "2026-11-27",
+      "stars": 26778,
+      "pushedAt": "2026-11-28",
       "license": "Apache-2.0"
     }
   },
@@ -654,7 +654,7 @@
       }
     ],
     "github": {
-      "stars": 10487,
+      "stars": 10488,
       "pushedAt": "2026-11-27",
       "license": null
     }
@@ -716,8 +716,8 @@
       }
     ],
     "github": {
-      "stars": 70623,
-      "pushedAt": "2026-11-27",
+      "stars": 70624,
+      "pushedAt": "2026-11-28",
       "license": "Apache-2.0"
     }
   }
