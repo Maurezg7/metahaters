@@ -1,5 +1,19 @@
 [
   {
+    "id": "stepfun/step-5",
+    "name": "StepFun: Step 5",
+    "provider": "stepfun",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1M",
+    "inputPer1M": 1,
+    "outputPer1M": 2.7,
+    "isFree": false,
+    "created": 1796019325
+  },
+  {
     "id": "upstage/solar-mini-4-5",
     "name": "Upstage: Solar Mini 4.5 (Preview)",
     "provider": "upstage",
@@ -581,7 +595,7 @@
     "flag": "🇨🇳",
     "countryName": "China",
     "region": "China",
-    "context": "1M",
+    "context": "262K",
     "inputPer1M": 1,
     "outputPer1M": 2.7,
     "isFree": false,
@@ -822,20 +836,6 @@
     "context": "1.1M",
     "inputPer1M": 0.1,
     "outputPer1M": 0.5,
-    "isFree": false,
-    "created": 1790100786
-  },
-  {
-    "id": "openai/gpt-6-luna:batch",
-    "name": "OpenAI: GPT-6 Luna (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.25,
     "isFree": false,
     "created": 1790100786
   }
