@@ -1,5 +1,19 @@
 [
   {
+    "id": "amazon/ergo-1.0",
+    "name": "Amazon Ergo",
+    "provider": "amazon",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1.0M",
+    "inputPer1M": 1,
+    "outputPer1M": 3,
+    "isFree": false,
+    "created": 1796147413
+  },
+  {
     "id": "stepfun/step-5",
     "name": "StepFun: Step 5",
     "provider": "stepfun",
@@ -274,8 +288,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 2,
-    "outputPer1M": 10,
+    "inputPer1M": 4,
+    "outputPer1M": 20,
     "isFree": false,
     "created": 1794326871
   },
@@ -288,8 +302,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
+    "inputPer1M": 2,
+    "outputPer1M": 10,
     "isFree": false,
     "created": 1794326871
   },
@@ -484,8 +498,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.075,
-    "outputPer1M": 0.3,
+    "inputPer1M": 0.15,
+    "outputPer1M": 0.6,
     "isFree": false,
     "created": 1792379569
   },
@@ -498,8 +512,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.6,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.2,
     "isFree": false,
     "created": 1792225624
   },
@@ -527,7 +541,7 @@
     "region": "USA",
     "context": "1.0M",
     "inputPer1M": 0.15,
-    "outputPer1M": 0.45,
+    "outputPer1M": 0.47,
     "isFree": false,
     "created": 1792076662
   },
@@ -568,8 +582,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 2,
-    "outputPer1M": 10,
+    "inputPer1M": 4,
+    "outputPer1M": 20,
     "isFree": false,
     "created": 1791907477
   },
@@ -582,8 +596,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
+    "inputPer1M": 2,
+    "outputPer1M": 10,
     "isFree": false,
     "created": 1791907477
   },
@@ -824,19 +838,5 @@
     "outputPer1M": 0.25,
     "isFree": false,
     "created": 1790100791
-  },
-  {
-    "id": "openai/gpt-6-luna",
-    "name": "OpenAI: GPT-6 Luna",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.1,
-    "outputPer1M": 0.5,
-    "isFree": false,
-    "created": 1790100786
   }
 ]
