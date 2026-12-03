@@ -1,5 +1,19 @@
 [
   {
+    "id": "z-ai/glm-5.4",
+    "name": "Z.ai: GLM 5.4",
+    "provider": "z-ai",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 1.4,
+    "outputPer1M": 4.4,
+    "isFree": false,
+    "created": 1796186836
+  },
+  {
     "id": "amazon/ergo-1.0",
     "name": "Amazon Ergo",
     "provider": "amazon",
@@ -29,7 +43,7 @@
   },
   {
     "id": "upstage/solar-mini-4-5",
-    "name": "Upstage: Solar Mini 4.5 (Preview)",
+    "name": "Upstage: Solar Mini 4.5",
     "provider": "upstage",
     "country": "KR",
     "flag": "🇰🇷",
@@ -532,6 +546,20 @@
     "created": 1792225624
   },
   {
+    "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "provider": "deepseek",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.3,
+    "outputPer1M": 1.2,
+    "isFree": false,
+    "created": 1792225624
+  },
+  {
     "id": "nvidia/nemotron-3.5-super-vl",
     "name": "NVIDIA: Nemotron 3.5 Super VL",
     "provider": "nvidia",
@@ -600,20 +628,6 @@
     "outputPer1M": 10,
     "isFree": false,
     "created": 1791907477
-  },
-  {
-    "id": "stepfun/step-5-preview",
-    "name": "StepFun: Step 5 Preview",
-    "provider": "stepfun",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "262K",
-    "inputPer1M": 1,
-    "outputPer1M": 2.7,
-    "isFree": false,
-    "created": 1791462849
   },
   {
     "id": "anthropic/claude-haiku-5.5",
@@ -782,20 +796,6 @@
     "outputPer1M": 12,
     "isFree": false,
     "created": 1790191228
-  },
-  {
-    "id": "upstage/solar-mini4",
-    "name": "Upstage: Solar Mini 4",
-    "provider": "upstage",
-    "country": "KR",
-    "flag": "🇰🇷",
-    "countryName": "Corea del Sur",
-    "region": "Asia-Pac",
-    "context": "524K",
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.2,
-    "isFree": false,
-    "created": 1790160358
   },
   {
     "id": "cohere/command-a-plus",
