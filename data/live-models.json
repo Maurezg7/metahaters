@@ -1,5 +1,33 @@
 [
   {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "provider": "qwen",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.054,
+    "outputPer1M": 0.326,
+    "isFree": false,
+    "created": 1796350868
+  },
+  {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "provider": "minimax",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1M",
+    "inputPer1M": 0.8,
+    "outputPer1M": 3.1,
+    "isFree": false,
+    "created": 1796311489
+  },
+  {
     "id": "z-ai/glm-5.4",
     "name": "Z.ai: GLM 5.4",
     "provider": "z-ai",
@@ -35,7 +63,7 @@
     "flag": "🇨🇳",
     "countryName": "China",
     "region": "China",
-    "context": "1M",
+    "context": "1.0M",
     "inputPer1M": 1,
     "outputPer1M": 2.7,
     "isFree": false,
@@ -810,33 +838,5 @@
     "outputPer1M": 1.5,
     "isFree": false,
     "created": 1790102896
-  },
-  {
-    "id": "openai/gpt-6-luna-pro",
-    "name": "OpenAI: GPT-6 Luna Pro",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.1,
-    "outputPer1M": 0.5,
-    "isFree": false,
-    "created": 1790100791
-  },
-  {
-    "id": "openai/gpt-6-luna-pro:batch",
-    "name": "OpenAI: GPT-6 Luna Pro (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.25,
-    "isFree": false,
-    "created": 1790100791
   }
 ]
