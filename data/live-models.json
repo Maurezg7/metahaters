@@ -8,8 +8,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.054,
-    "outputPer1M": 0.326,
+    "inputPer1M": 0.06,
+    "outputPer1M": 0.36,
     "isFree": false,
     "created": 1796350868
   },
@@ -378,6 +378,20 @@
     "created": 1794253781
   },
   {
+    "id": "anthropic/claude-mythos-5.2",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 8,
+    "outputPer1M": 40,
+    "isFree": false,
+    "created": 1794189415
+  },
+  {
     "id": "liquid/lfm-3-1.7b",
     "name": "LiquidAI: LFM3-1.7B",
     "provider": "liquid",
@@ -446,6 +460,48 @@
     "outputPer1M": 1.25,
     "isFree": false,
     "created": 1793626154
+  },
+  {
+    "id": "openai/gpt-5.6-cyber",
+    "name": "OpenAI: GPT-5.6 Cyber",
+    "provider": "openai",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "400K",
+    "inputPer1M": 12.5,
+    "outputPer1M": 75,
+    "isFree": false,
+    "created": 1793287256
+  },
+  {
+    "id": "anthropic/claude-mythos-5",
+    "name": "Anthropic: Claude Mythos 5",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 10,
+    "outputPer1M": 50,
+    "isFree": false,
+    "created": 1793287254
+  },
+  {
+    "id": "anthropic/claude-mythos-5.1",
+    "name": "Anthropic: Claude Mythos 5.1",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 10,
+    "outputPer1M": 50,
+    "isFree": false,
+    "created": 1793287252
   },
   {
     "id": "openai/gpt-6.1-terra-pro",
@@ -540,8 +596,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.6,
+    "inputPer1M": 0.075,
+    "outputPer1M": 0.3,
     "isFree": false,
     "created": 1792379569
   },
@@ -782,61 +838,5 @@
     "outputPer1M": 10,
     "isFree": false,
     "created": 1790618686
-  },
-  {
-    "id": "anthropic/claude-sonnet-5.5:batch",
-    "name": "Anthropic: Claude Sonnet 5.5 (batch)",
-    "provider": "anthropic",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
-    "isFree": false,
-    "created": 1790618686
-  },
-  {
-    "id": "z-ai/glm-5.3-prime",
-    "name": "Z.ai: GLM 5.3 Prime",
-    "provider": "z-ai",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "1M",
-    "inputPer1M": 1.68,
-    "outputPer1M": 5.28,
-    "isFree": false,
-    "created": 1790199651
-  },
-  {
-    "id": "qwen/qwen3.8-max-prime",
-    "name": "Qwen: Qwen3.8 Max Prime",
-    "provider": "qwen",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "1M",
-    "inputPer1M": 4,
-    "outputPer1M": 12,
-    "isFree": false,
-    "created": 1790191228
-  },
-  {
-    "id": "cohere/command-a-plus",
-    "name": "Cohere: Command A+",
-    "provider": "cohere",
-    "country": "CA",
-    "flag": "🇨🇦",
-    "countryName": "Canadá",
-    "region": "USA",
-    "context": "192K",
-    "inputPer1M": 0.3,
-    "outputPer1M": 1.5,
-    "isFree": false,
-    "created": 1790102896
   }
 ]
