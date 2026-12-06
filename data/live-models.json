@@ -569,7 +569,7 @@
     "region": "China",
     "context": "1.0M",
     "inputPer1M": 0.253,
-    "outputPer1M": 8.8,
+    "outputPer1M": 8.1,
     "isFree": false,
     "created": 1792778188
   },
