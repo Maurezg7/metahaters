@@ -294,17 +294,17 @@
     "created": 1794506460
   },
   {
-    "id": "baidu/ernie-5.5-flash-preview:free",
-    "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+    "id": "baidu/ernie-5.5-flash-preview",
+    "name": "Baidu: ERNIE-5.5-Flash-Preview",
     "provider": "baidu",
     "country": "CN",
     "flag": "🇨🇳",
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0,
-    "outputPer1M": 0,
-    "isFree": true,
+    "inputPer1M": 0.28,
+    "outputPer1M": 1.13,
+    "isFree": false,
     "created": 1794333533
   },
   {
