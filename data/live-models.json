@@ -1,5 +1,19 @@
 [
   {
+    "id": "google/gemini-nano-banana-3",
+    "name": "Google: Nano Banana 3",
+    "provider": "google",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "131K",
+    "inputPer1M": 1.5,
+    "outputPer1M": 7.5,
+    "isFree": false,
+    "created": 1796749366
+  },
+  {
     "id": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",
     "provider": "qwen",
@@ -10,6 +24,20 @@
     "context": "1.0M",
     "inputPer1M": 0.06,
     "outputPer1M": 0.36,
+    "isFree": false,
+    "created": 1796350868
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "provider": "qwen",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.039,
+    "outputPer1M": 0.29,
     "isFree": false,
     "created": 1796350868
   },
@@ -52,6 +80,20 @@
     "context": "1.0M",
     "inputPer1M": 1,
     "outputPer1M": 3,
+    "isFree": false,
+    "created": 1796147413
+  },
+  {
+    "id": "amazon/ergo-1.0:tee",
+    "name": "Amazon Ergo (TEE)",
+    "provider": "amazon",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1.0M",
+    "inputPer1M": 0.765,
+    "outputPer1M": 2.385,
     "isFree": false,
     "created": 1796147413
   },
@@ -756,6 +798,20 @@
     "created": 1791300825
   },
   {
+    "id": "google/gemini-nano-banana-2.1:batch",
+    "name": "Google: Nano Banana 2.1 (batch)",
+    "provider": "google",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "66K",
+    "inputPer1M": 0.75,
+    "outputPer1M": 3.75,
+    "isFree": false,
+    "created": 1791300825
+  },
+  {
     "id": "mistralai/mistral-large-4-0",
     "name": "Mistral: Mistral Large 4",
     "provider": "mistralai",
@@ -782,61 +838,5 @@
     "outputPer1M": 10,
     "isFree": false,
     "created": 1790702886
-  },
-  {
-    "id": "openai/gpt-6.1-sol-pro:batch",
-    "name": "OpenAI: GPT-6.1 Sol Pro (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
-    "isFree": false,
-    "created": 1790702886
-  },
-  {
-    "id": "openai/gpt-6.1-sol",
-    "name": "OpenAI: GPT-6.1 Sol",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 2,
-    "outputPer1M": 10,
-    "isFree": false,
-    "created": 1790702882
-  },
-  {
-    "id": "openai/gpt-6.1-sol:batch",
-    "name": "OpenAI: GPT-6.1 Sol (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
-    "isFree": false,
-    "created": 1790702882
-  },
-  {
-    "id": "anthropic/claude-sonnet-5.5",
-    "name": "Anthropic: Claude Sonnet 5.5",
-    "provider": "anthropic",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1M",
-    "inputPer1M": 2,
-    "outputPer1M": 10,
-    "isFree": false,
-    "created": 1790618686
   }
 ]
