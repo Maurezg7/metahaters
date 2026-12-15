@@ -1,5 +1,19 @@
 [
   {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "provider": "deepseek",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.1,
+    "outputPer1M": 0.4,
+    "isFree": false,
+    "created": 1797250980
+  },
+  {
     "id": "openai/gpt-6.3-astra",
     "name": "OpenAI: GPT-6.3 Astra",
     "provider": "openai",
@@ -638,7 +652,7 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.253,
+    "inputPer1M": 0.21,
     "outputPer1M": 8.1,
     "isFree": false,
     "created": 1792778188
@@ -680,8 +694,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.6,
+    "inputPer1M": 0.036,
+    "outputPer1M": 0.5,
     "isFree": false,
     "created": 1792225624
   },
@@ -822,20 +836,6 @@
     "context": "66K",
     "inputPer1M": 1.5,
     "outputPer1M": 7.5,
-    "isFree": false,
-    "created": 1791300825
-  },
-  {
-    "id": "google/gemini-nano-banana-2.1:batch",
-    "name": "Google: Nano Banana 2.1 (batch)",
-    "provider": "google",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "66K",
-    "inputPer1M": 0.75,
-    "outputPer1M": 3.75,
     "isFree": false,
     "created": 1791300825
   }
