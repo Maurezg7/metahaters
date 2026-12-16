@@ -1,5 +1,33 @@
 [
   {
+    "id": "google/lyria-4",
+    "name": "Google: Lyria 4",
+    "provider": "google",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1.0M",
+    "inputPer1M": 0,
+    "outputPer1M": 0,
+    "isFree": true,
+    "created": 1797376078
+  },
+  {
+    "id": "qwen/qwen3.8-flash-next",
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "provider": "qwen",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "262K",
+    "inputPer1M": 0.15,
+    "outputPer1M": 0.5,
+    "isFree": false,
+    "created": 1797366751
+  },
+  {
     "id": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "provider": "deepseek",
@@ -8,8 +36,22 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.1,
-    "outputPer1M": 0.4,
+    "inputPer1M": 0.3,
+    "outputPer1M": 1.2,
+    "isFree": false,
+    "created": 1797250980
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "provider": "deepseek",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.05,
+    "outputPer1M": 0.2,
     "isFree": false,
     "created": 1797250980
   },
@@ -162,8 +204,8 @@
     "countryName": "Corea del Sur",
     "region": "Asia-Pac",
     "context": "524K",
-    "inputPer1M": 0.01,
-    "outputPer1M": 0.04,
+    "inputPer1M": 0.03,
+    "outputPer1M": 0.12,
     "isFree": false,
     "created": 1795562304
   },
@@ -680,8 +722,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.075,
-    "outputPer1M": 0.3,
+    "inputPer1M": 0.15,
+    "outputPer1M": 0.6,
     "isFree": false,
     "created": 1792379569
   },
@@ -796,47 +838,5 @@
     "outputPer1M": 10,
     "isFree": false,
     "created": 1791907477
-  },
-  {
-    "id": "anthropic/claude-haiku-5.5",
-    "name": "Anthropic: Claude Haiku 5.5",
-    "provider": "anthropic",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1M",
-    "inputPer1M": 0.1,
-    "outputPer1M": 0.5,
-    "isFree": false,
-    "created": 1791397883
-  },
-  {
-    "id": "anthropic/claude-haiku-5.5:batch",
-    "name": "Anthropic: Claude Haiku 5.5 (batch)",
-    "provider": "anthropic",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1M",
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.25,
-    "isFree": false,
-    "created": 1791397883
-  },
-  {
-    "id": "google/gemini-nano-banana-2.1",
-    "name": "Google: Nano Banana 2.1",
-    "provider": "google",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "66K",
-    "inputPer1M": 1.5,
-    "outputPer1M": 7.5,
-    "isFree": false,
-    "created": 1791300825
   }
 ]
