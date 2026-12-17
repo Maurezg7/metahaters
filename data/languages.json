@@ -60,8 +60,8 @@
       }
     ],
     "github": {
-      "stars": 112064,
-      "pushedAt": "2026-12-16",
+      "stars": 112068,
+      "pushedAt": "2026-12-17",
       "license": "Apache-2.0"
     }
   },
@@ -126,8 +126,8 @@
       }
     ],
     "github": {
-      "stars": 76785,
-      "pushedAt": "2026-12-16",
+      "stars": 76804,
+      "pushedAt": "2026-12-17",
       "license": "NOASSERTION"
     }
   },
@@ -188,7 +188,7 @@
       }
     ],
     "github": {
-      "stars": 138293,
+      "stars": 138314,
       "pushedAt": "2026-12-16",
       "license": "BSD-3-Clause"
     }
@@ -250,8 +250,8 @@
       }
     ],
     "github": {
-      "stars": 121573,
-      "pushedAt": "2026-12-16",
+      "stars": 121615,
+      "pushedAt": "2026-12-17",
       "license": "Apache-2.0"
     }
   },
@@ -313,7 +313,7 @@
     ],
     "github": {
       "stars": 25781,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "license": "GPL-3.0"
     }
   },
@@ -374,8 +374,8 @@
       }
     ],
     "github": {
-      "stars": 53804,
-      "pushedAt": "2026-12-16",
+      "stars": 53806,
+      "pushedAt": "2026-12-17",
       "license": null
     }
   },
@@ -437,7 +437,7 @@
     ],
     "github": {
       "stars": 11378,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "license": "BSD-3-Clause"
     }
   },
@@ -491,7 +491,7 @@
     ],
     "github": {
       "stars": 1285,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "license": "Apache-2.0"
     }
   },
@@ -597,7 +597,7 @@
     ],
     "github": {
       "stars": 26783,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "license": "Apache-2.0"
     }
   },
@@ -654,7 +654,7 @@
       }
     ],
     "github": {
-      "stars": 10521,
+      "stars": 10526,
       "pushedAt": "2026-12-10",
       "license": null
     }
@@ -717,7 +717,7 @@
     ],
     "github": {
       "stars": 70717,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "license": "Apache-2.0"
     }
   }

@@ -14,20 +14,6 @@
     "created": 1797376078
   },
   {
-    "id": "qwen/qwen3.8-flash-next",
-    "name": "Qwen: Qwen3.8 Flash Next",
-    "provider": "qwen",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "262K",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.5,
-    "isFree": false,
-    "created": 1797366751
-  },
-  {
     "id": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "provider": "deepseek",
@@ -36,8 +22,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.6,
+    "inputPer1M": 0.034,
+    "outputPer1M": 0.46,
     "isFree": false,
     "created": 1797250980
   },
@@ -51,7 +37,7 @@
     "region": "China",
     "context": "1.0M",
     "inputPer1M": 0.05,
-    "outputPer1M": 0.2,
+    "outputPer1M": 0.15,
     "isFree": false,
     "created": 1797250980
   },
@@ -106,8 +92,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.024,
-    "outputPer1M": 0.144,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.15,
     "isFree": false,
     "created": 1796350868
   },
@@ -694,7 +680,7 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.21,
+    "inputPer1M": 0.207,
     "outputPer1M": 8.1,
     "isFree": false,
     "created": 1792778188
@@ -722,8 +708,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.075,
-    "outputPer1M": 0.3,
+    "inputPer1M": 0.15,
+    "outputPer1M": 0.6,
     "isFree": false,
     "created": 1792379569
   },
@@ -838,5 +824,19 @@
     "outputPer1M": 10,
     "isFree": false,
     "created": 1791907477
+  },
+  {
+    "id": "anthropic/claude-haiku-5.5",
+    "name": "Anthropic: Claude Haiku 5.5",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 0.1,
+    "outputPer1M": 0.5,
+    "isFree": false,
+    "created": 1791397883
   }
 ]
