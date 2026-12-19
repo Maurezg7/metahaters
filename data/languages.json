@@ -60,7 +60,7 @@
       }
     ],
     "github": {
-      "stars": 112083,
+      "stars": 112087,
       "pushedAt": "2026-12-18",
       "license": "Apache-2.0"
     }
@@ -126,8 +126,8 @@
       }
     ],
     "github": {
-      "stars": 76828,
-      "pushedAt": "2026-12-18",
+      "stars": 76857,
+      "pushedAt": "2026-12-19",
       "license": "NOASSERTION"
     }
   },
@@ -250,8 +250,8 @@
       }
     ],
     "github": {
-      "stars": 121701,
-      "pushedAt": "2026-12-18",
+      "stars": 121757,
+      "pushedAt": "2026-12-19",
       "license": "Apache-2.0"
     }
   },
@@ -312,7 +312,7 @@
       }
     ],
     "github": {
-      "stars": 25779,
+      "stars": 25778,
       "pushedAt": "2026-12-18",
       "license": "GPL-3.0"
     }
@@ -374,8 +374,8 @@
       }
     ],
     "github": {
-      "stars": 53809,
-      "pushedAt": "2026-12-18",
+      "stars": 53810,
+      "pushedAt": "2026-12-19",
       "license": null
     }
   },
@@ -436,8 +436,8 @@
       }
     ],
     "github": {
-      "stars": 11378,
-      "pushedAt": "2026-12-18",
+      "stars": 11379,
+      "pushedAt": "2026-12-19",
       "license": "BSD-3-Clause"
     }
   },
@@ -490,7 +490,7 @@
       }
     ],
     "github": {
-      "stars": 1285,
+      "stars": 1286,
       "pushedAt": "2026-12-18",
       "license": "Apache-2.0"
     }
@@ -596,7 +596,7 @@
       }
     ],
     "github": {
-      "stars": 26784,
+      "stars": 26789,
       "pushedAt": "2026-12-18",
       "license": "Apache-2.0"
     }
@@ -654,8 +654,8 @@
       }
     ],
     "github": {
-      "stars": 10526,
-      "pushedAt": "2026-12-10",
+      "stars": 10530,
+      "pushedAt": "2026-12-18",
       "license": null
     }
   },
@@ -717,7 +717,7 @@
     ],
     "github": {
       "stars": 70722,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "license": "Apache-2.0"
     }
   }
