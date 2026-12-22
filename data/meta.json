@@ -1,7 +1,7 @@
 {
   "name": "metahaters",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-21T14:21:12.882Z",
+  "lastUpdated": "2026-12-22T13:33:13.336Z",
   "autoUpdateIntervalHours": 6,
   "counts": {
     "models": 44,
@@ -15,7 +15,7 @@
       "name": "OpenRouter Models API",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "ok",
-      "totalSeen": 482
+      "totalSeen": 489
     },
     {
       "name": "GitHub REST API",
