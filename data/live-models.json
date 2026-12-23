@@ -28,6 +28,20 @@
     "created": 1797877359
   },
   {
+    "id": "anthropic/claude-opus-5.6:batch",
+    "name": "Anthropic: Claude Opus 5.6 (batch)",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 2,
+    "outputPer1M": 10,
+    "isFree": false,
+    "created": 1797877359
+  },
+  {
     "id": "anthropic/claude-sonnet-5.6",
     "name": "Anthropic: Claude Sonnet 5.6",
     "provider": "anthropic",
@@ -38,6 +52,20 @@
     "context": "1M",
     "inputPer1M": 2,
     "outputPer1M": 10,
+    "isFree": false,
+    "created": 1797877358
+  },
+  {
+    "id": "anthropic/claude-sonnet-5.6:batch",
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+    "provider": "anthropic",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "1M",
+    "inputPer1M": 1,
+    "outputPer1M": 5,
     "isFree": false,
     "created": 1797877358
   },
@@ -120,8 +148,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.034,
-    "outputPer1M": 0.46,
+    "inputPer1M": 0.019,
+    "outputPer1M": 0.13,
     "isFree": false,
     "created": 1797250980
   },
@@ -134,8 +162,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.045,
-    "outputPer1M": 0.194,
+    "inputPer1M": 0.024,
+    "outputPer1M": 0.093,
     "isFree": false,
     "created": 1797250980
   },
@@ -192,6 +220,20 @@
     "context": "131K",
     "inputPer1M": 1.5,
     "outputPer1M": 7.5,
+    "isFree": false,
+    "created": 1796749366
+  },
+  {
+    "id": "google/gemini-nano-banana-3:batch",
+    "name": "Google: Nano Banana 3 (batch)",
+    "provider": "google",
+    "country": "US",
+    "flag": "🇺🇸",
+    "countryName": "Estados Unidos",
+    "region": "USA",
+    "context": "131K",
+    "inputPer1M": 0.75,
+    "outputPer1M": 3.75,
     "isFree": false,
     "created": 1796749366
   },
@@ -288,8 +330,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 0.403,
-    "outputPer1M": 1.225,
+    "inputPer1M": 0.448,
+    "outputPer1M": 1.357,
     "isFree": false,
     "created": 1796147413
   },
@@ -796,47 +838,5 @@
     "outputPer1M": 5,
     "isFree": false,
     "created": 1793038409
-  },
-  {
-    "id": "openai/gpt-6.1-terra:batch",
-    "name": "OpenAI: GPT-6.1 Terra (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.5,
-    "outputPer1M": 2.5,
-    "isFree": false,
-    "created": 1793038409
-  },
-  {
-    "id": "moonshotai/kimi-k3.1-pro",
-    "name": "MoonshotAI: Kimi K3.1 Pro",
-    "provider": "moonshotai",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "1.0M",
-    "inputPer1M": 0.23,
-    "outputPer1M": 8.991,
-    "isFree": false,
-    "created": 1792778188
-  },
-  {
-    "id": "moonshotai/kimi-k3.1-pro:batch",
-    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-    "provider": "moonshotai",
-    "country": "CN",
-    "flag": "🇨🇳",
-    "countryName": "China",
-    "region": "China",
-    "context": "1.0M",
-    "inputPer1M": 0.372,
-    "outputPer1M": 5.583,
-    "isFree": false,
-    "created": 1792778188
   }
 ]
