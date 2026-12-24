@@ -148,8 +148,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.019,
-    "outputPer1M": 0.13,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.1,
     "isFree": false,
     "created": 1797250980
   },
@@ -162,8 +162,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.024,
-    "outputPer1M": 0.093,
+    "inputPer1M": 0.03,
+    "outputPer1M": 0.115,
     "isFree": false,
     "created": 1797250980
   },
@@ -176,8 +176,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.55,
-    "outputPer1M": 1.4,
+    "inputPer1M": 0.21,
+    "outputPer1M": 1.1,
     "isFree": false,
     "created": 1797250980
   },
@@ -330,8 +330,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 0.448,
-    "outputPer1M": 1.357,
+    "inputPer1M": 0.485,
+    "outputPer1M": 1.466,
     "isFree": false,
     "created": 1796147413
   },
