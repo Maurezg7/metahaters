@@ -1,5 +1,19 @@
 [
   {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "name": "MoonshotAI: Kimi K3.2 Flash",
+    "provider": "moonshotai",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "1.0M",
+    "inputPer1M": 0.3,
+    "outputPer1M": 1.2,
+    "isFree": false,
+    "created": 1798207066
+  },
+  {
     "id": "openai/gpt-6.2-cyber",
     "name": "OpenAI: GPT-6.2 Cyber",
     "provider": "openai",
@@ -148,8 +162,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.013,
-    "outputPer1M": 0.21,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.1,
     "isFree": false,
     "created": 1797250980
   },
@@ -162,8 +176,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.025,
-    "outputPer1M": 0.15,
+    "inputPer1M": 0.026,
+    "outputPer1M": 0.151,
     "isFree": false,
     "created": 1797250980
   },
@@ -824,19 +838,5 @@
     "outputPer1M": 2.5,
     "isFree": false,
     "created": 1793038556
-  },
-  {
-    "id": "openai/gpt-6.1-terra",
-    "name": "OpenAI: GPT-6.1 Terra",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 1,
-    "outputPer1M": 5,
-    "isFree": false,
-    "created": 1793038409
   }
 ]
