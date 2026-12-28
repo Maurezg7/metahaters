@@ -267,8 +267,8 @@
     "agentTip": "Conecta el Supabase MCP server a tu agente para que cree tablas, RLS y queries automáticamente.",
     "url": "https://supabase.com",
     "github": {
-      "stars": 116483,
-      "pushedAt": "2026-12-27",
+      "stars": 116552,
+      "pushedAt": "2026-12-28",
       "license": "Apache-2.0"
     },
     "logo": "https://cdn.simpleicons.org/supabase/3ECF8E"
@@ -316,8 +316,8 @@
     "agentTip": "Si superas los 500MB gratis de Supabase en una hackathon de datos masivos, TiDB Serverless te da 25GB gratis.",
     "url": "https://tidbcloud.com",
     "github": {
-      "stars": 40896,
-      "pushedAt": "2026-12-27",
+      "stars": 40903,
+      "pushedAt": "2026-12-28",
       "license": "Apache-2.0"
     },
     "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23121215%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-monospace%2Cmonospace%22%20font-weight%3D%22800%22%20font-size%3D%2213%22%20fill%3D%22%23FB7185%22%3ETi%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -365,7 +365,7 @@
     "agentTip": "Usa DB branching antes de dejar que un agente corra migraciones destructivas.",
     "url": "https://neon.tech",
     "github": {
-      "stars": 23571,
+      "stars": 23577,
       "pushedAt": "2026-08-31",
       "license": "Apache-2.0"
     },
@@ -414,8 +414,8 @@
     "agentTip": "Cachea las respuestas de tu demo en Upstash para que los clics repetidos de los jueces carguen en 20ms.",
     "url": "https://upstash.com",
     "github": {
-      "stars": 989,
-      "pushedAt": "2026-12-25",
+      "stars": 988,
+      "pushedAt": "2026-12-28",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/upstash/00E9A3"
@@ -512,8 +512,8 @@
     "agentTip": "Si solo necesitas leer una URL rápida gratis sin límite de cuenta, usa `https://r.jina.ai/TU_URL` como alternativa $0.",
     "url": "https://firecrawl.dev",
     "github": {
-      "stars": 224470,
-      "pushedAt": "2026-12-27",
+      "stars": 224882,
+      "pushedAt": "2026-12-28",
       "license": "AGPL-3.0"
     },
     "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23121215%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-monospace%2Cmonospace%22%20font-weight%3D%22800%22%20font-size%3D%2213%22%20fill%3D%22%23FB923C%22%3EFC%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -561,7 +561,7 @@
     "agentTip": "El truco más rápido de hackathon para alimentar agentes con URLs en vivo.",
     "url": "https://jina.ai/reader",
     "github": {
-      "stars": 12358,
+      "stars": 12361,
       "pushedAt": "2026-12-27",
       "license": "Apache-2.0"
     },
@@ -659,8 +659,8 @@
     "agentTip": "Usa Stripe Agent Toolkit para que tu agente genere links de cobro autónomos en la demo.",
     "url": "https://stripe.com/docs",
     "github": {
-      "stars": 4605,
-      "pushedAt": "2026-12-26",
+      "stars": 4607,
+      "pushedAt": "2026-12-27",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/stripe/635BFF"
@@ -708,8 +708,8 @@
     "agentTip": "Perfecta como fuente de datos reales en vivo para demos de impacto ambiental o agro.",
     "url": "https://open-meteo.com",
     "github": {
-      "stars": 6886,
-      "pushedAt": "2026-12-25",
+      "stars": 6899,
+      "pushedAt": "2026-12-28",
       "license": "AGPL-3.0"
     },
     "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23121215%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-monospace%2Cmonospace%22%20font-weight%3D%22800%22%20font-size%3D%2213%22%20fill%3D%22%2338BDF8%22%3EOM%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -855,7 +855,7 @@
     "agentTip": "Enviar un email o alerta real al celular de un juez durante la demo causa efecto 'wow' instantáneo.",
     "url": "https://resend.com",
     "github": {
-      "stars": 997,
+      "stars": 998,
       "pushedAt": "2026-12-26",
       "license": "MIT"
     },
@@ -1039,8 +1039,8 @@
     "agentTip": "Despliega la demo en un Space gratis con Gradio.",
     "url": "https://huggingface.co/docs/inference-providers",
     "github": {
-      "stars": 2663,
-      "pushedAt": "2026-12-27",
+      "stars": 2664,
+      "pushedAt": "2026-12-28",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/huggingface/FFD21E"

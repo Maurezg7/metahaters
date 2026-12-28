@@ -176,8 +176,8 @@
     "countryName": "China",
     "region": "China",
     "context": "1.0M",
-    "inputPer1M": 0.02,
-    "outputPer1M": 0.115,
+    "inputPer1M": 0.023,
+    "outputPer1M": 0.135,
     "isFree": false,
     "created": 1797250980
   },
@@ -344,8 +344,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 0.485,
-    "outputPer1M": 1.466,
+    "inputPer1M": 0.5,
+    "outputPer1M": 1.337,
     "isFree": false,
     "created": 1796147413
   },
