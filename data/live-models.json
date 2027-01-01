@@ -322,6 +322,20 @@
     "created": 1796186836
   },
   {
+    "id": "z-ai/glm-5.4:tee",
+    "name": "Z.ai: GLM 5.4 (TEE)",
+    "provider": "z-ai",
+    "country": "CN",
+    "flag": "🇨🇳",
+    "countryName": "China",
+    "region": "China",
+    "context": "262K",
+    "inputPer1M": 1.4,
+    "outputPer1M": 4.4,
+    "isFree": false,
+    "created": 1796186836
+  },
+  {
     "id": "amazon/ergo-1.0",
     "name": "Amazon Ergo",
     "provider": "amazon",
@@ -344,8 +358,8 @@
     "countryName": "Estados Unidos",
     "region": "USA",
     "context": "1.0M",
-    "inputPer1M": 0.468,
-    "outputPer1M": 1.403,
+    "inputPer1M": 0.409,
+    "outputPer1M": 1.226,
     "isFree": false,
     "created": 1796147413
   },
@@ -822,20 +836,6 @@
     "context": "1.1M",
     "inputPer1M": 1,
     "outputPer1M": 5,
-    "isFree": false,
-    "created": 1793038556
-  },
-  {
-    "id": "openai/gpt-6.1-terra-pro:batch",
-    "name": "OpenAI: GPT-6.1 Terra Pro (batch)",
-    "provider": "openai",
-    "country": "US",
-    "flag": "🇺🇸",
-    "countryName": "Estados Unidos",
-    "region": "USA",
-    "context": "1.1M",
-    "inputPer1M": 0.5,
-    "outputPer1M": 2.5,
     "isFree": false,
     "created": 1793038556
   }
