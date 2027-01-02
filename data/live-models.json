@@ -120,8 +120,8 @@
     "countryName": "Francia",
     "region": "Europa",
     "context": "1.0M",
-    "inputPer1M": 0.084,
-    "outputPer1M": 0.24,
+    "inputPer1M": 0.168,
+    "outputPer1M": 0.48,
     "isFree": false,
     "created": 1797522689
   },
@@ -134,8 +134,8 @@
     "countryName": "Francia",
     "region": "Europa",
     "context": "1.0M",
-    "inputPer1M": 0.042,
-    "outputPer1M": 0.12,
+    "inputPer1M": 0.084,
+    "outputPer1M": 0.24,
     "isFree": false,
     "created": 1797522689
   },

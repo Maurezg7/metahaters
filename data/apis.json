@@ -86,7 +86,7 @@
     "agentTip": "Combina Groq para pasos rápidos de agentes (routing/extraction) y reserva modelos lentos solo para síntesis final.",
     "url": "https://console.groq.com",
     "github": {
-      "stars": 272,
+      "stars": 271,
       "pushedAt": "2026-10-12",
       "license": "Apache-2.0"
     },
@@ -267,7 +267,7 @@
     "agentTip": "Conecta el Supabase MCP server a tu agente para que cree tablas, RLS y queries automáticamente.",
     "url": "https://supabase.com",
     "github": {
-      "stars": 116757,
+      "stars": 116789,
       "pushedAt": "2027-01-01",
       "license": "Apache-2.0"
     },
@@ -415,7 +415,7 @@
     "url": "https://upstash.com",
     "github": {
       "stars": 988,
-      "pushedAt": "2026-12-31",
+      "pushedAt": "2027-01-01",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/upstash/00E9A3"
@@ -512,8 +512,8 @@
     "agentTip": "Si solo necesitas leer una URL rápida gratis sin límite de cuenta, usa `https://r.jina.ai/TU_URL` como alternativa $0.",
     "url": "https://firecrawl.dev",
     "github": {
-      "stars": 227894,
-      "pushedAt": "2027-01-01",
+      "stars": 228907,
+      "pushedAt": "2027-01-02",
       "license": "AGPL-3.0"
     },
     "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23121215%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-monospace%2Cmonospace%22%20font-weight%3D%22800%22%20font-size%3D%2213%22%20fill%3D%22%23FB923C%22%3EFC%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -561,7 +561,7 @@
     "agentTip": "El truco más rápido de hackathon para alimentar agentes con URLs en vivo.",
     "url": "https://jina.ai/reader",
     "github": {
-      "stars": 12369,
+      "stars": 12371,
       "pushedAt": "2026-12-30",
       "license": "Apache-2.0"
     },
@@ -659,8 +659,8 @@
     "agentTip": "Usa Stripe Agent Toolkit para que tu agente genere links de cobro autónomos en la demo.",
     "url": "https://stripe.com/docs",
     "github": {
-      "stars": 4612,
-      "pushedAt": "2026-12-31",
+      "stars": 4614,
+      "pushedAt": "2027-01-01",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/stripe/635BFF"
@@ -708,8 +708,8 @@
     "agentTip": "Perfecta como fuente de datos reales en vivo para demos de impacto ambiental o agro.",
     "url": "https://open-meteo.com",
     "github": {
-      "stars": 6912,
-      "pushedAt": "2027-01-01",
+      "stars": 6919,
+      "pushedAt": "2027-01-02",
       "license": "AGPL-3.0"
     },
     "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23121215%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-monospace%2Cmonospace%22%20font-weight%3D%22800%22%20font-size%3D%2213%22%20fill%3D%22%2338BDF8%22%3EOM%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -806,7 +806,7 @@
     "agentTip": "El mejor hub para meter generación de video (Kling/Wan) o 3D en tu demo sin montar GPUs.",
     "url": "https://fal.ai",
     "github": {
-      "stars": 193,
+      "stars": 194,
       "pushedAt": "2026-12-18",
       "license": "MIT"
     },
@@ -1039,8 +1039,8 @@
     "agentTip": "Despliega la demo en un Space gratis con Gradio.",
     "url": "https://huggingface.co/docs/inference-providers",
     "github": {
-      "stars": 2674,
-      "pushedAt": "2027-01-01",
+      "stars": 2678,
+      "pushedAt": "2027-01-02",
       "license": "MIT"
     },
     "logo": "https://cdn.simpleicons.org/huggingface/FFD21E"
